@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://du8itjkcb276m"]
+
+[ext_resource type="Script" uid="uid://cew56nwip2yuj" path="res://KeyFiles/win_screen.gd" id="1_4rxrk"]
+
+[node name="WinScreen" type="Control" unique_id=2021617238]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4rxrk")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1795373360]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=565410106]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1835672809]
+layout_mode = 2
+text = "YAYYY YOU DID IT WOOO"
+
+[node name="TimeLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=210454097]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="MenuButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1383352164]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Main Menu"

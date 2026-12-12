@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dkfeihpomxvl4"]
+
+[ext_resource type="Script" uid="uid://kfqtjjfsjsyn" path="res://KeyFiles/level.gd" id="1_brfeg"]
+[ext_resource type="PackedScene" uid="uid://ddi2iwg772ksq" path="res://Room_Pool/midstartroom.tscn" id="2_bexsd"]
+[ext_resource type="PackedScene" uid="uid://dbqecrpdml2bc" path="res://Player/player.tscn" id="2_gwo8f"]
+[ext_resource type="PackedScene" uid="uid://1nscb8b556hp" path="res://Room_Pool/midendroom.tscn" id="3_0pccd"]
+[ext_resource type="PackedScene" uid="uid://dxmyhrrj4p4ou" path="res://Room_Pool/room_lowtomid.tscn" id="3_2ngov"]
+[ext_resource type="PackedScene" uid="uid://d0rbcka7pq048" path="res://Room_Pool/highstartroom.tscn" id="3_qs4e2"]
+[ext_resource type="PackedScene" uid="uid://cxi2b2x4p5nmq" path="res://Room_Pool/room_lowtohigh.tscn" id="4_2ngov"]
+[ext_resource type="PackedScene" uid="uid://catn8lhqg5uk0" path="res://Room_Pool/startroom.tscn" id="4_s3vr4"]
+[ext_resource type="PackedScene" uid="uid://dlvaj1mi2fn2r" path="res://Room_Pool/highendroom.tscn" id="4_ypn5g"]
+[ext_resource type="PackedScene" uid="uid://dkfpm7vrw1i4o" path="res://Room_Pool/lowendroom.tscn" id="5_a2s52"]
+[ext_resource type="PackedScene" uid="uid://b46xrxwvty0aw" path="res://Room_Pool/room_lowtolow.tscn" id="8_a2s52"]
+[ext_resource type="PackedScene" uid="uid://dbc0grnsq5r0u" path="res://Room_Pool/room_midtolow.tscn" id="9_quqsk"]
+[ext_resource type="PackedScene" uid="uid://b2tcl36jxq2ja" path="res://Room_Pool/room_midtomid.tscn" id="10_h0xjn"]
+[ext_resource type="PackedScene" uid="uid://4mpwjdbj5bmk" path="res://Room_Pool/room_midtohigh.tscn" id="11_bexsd"]
+[ext_resource type="PackedScene" uid="uid://cd0t721awhf2b" path="res://Room_Pool/room_hightolow.tscn" id="14_ep7ie"]
+[ext_resource type="PackedScene" uid="uid://dxbjkr6cssh5l" path="res://Room_Pool/room_hightomid.tscn" id="15_x5g2g"]
+[ext_resource type="PackedScene" uid="uid://dou6kuh0s75hp" path="res://Room_Pool/room_hightohigh.tscn" id="16_ithll"]
+
+[node name="Level" type="Node2D" unique_id=1606573808]
+script = ExtResource("1_brfeg")
+start_rooms = Array[PackedScene]([ExtResource("2_bexsd"), ExtResource("3_qs4e2"), ExtResource("4_s3vr4")])
+finish_rooms = Array[PackedScene]([ExtResource("3_0pccd"), ExtResource("4_ypn5g"), ExtResource("5_a2s52")])
+room_pool = Array[PackedScene]([ExtResource("3_2ngov"), ExtResource("4_2ngov"), ExtResource("8_a2s52"), ExtResource("9_quqsk"), ExtResource("10_h0xjn"), ExtResource("11_bexsd"), ExtResource("14_ep7ie"), ExtResource("15_x5g2g"), ExtResource("16_ithll")])
+
+[node name="Rooms" type="Node2D" parent="." unique_id=1998266169]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1042833606]
+
+[node name="Player" parent="." unique_id=1500770421 instance=ExtResource("2_gwo8f")]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=36284555]
+
+[node name="TimeLabel" type="Label" parent="HUD" unique_id=1797604849]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -41.0
+offset_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.31360263, 0.6034042, 0.3938319, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "60.00"
+
+[node name="MessageLabel" type="Label" parent="HUD" unique_id=924242171]
+offset_left = 111.0
+offset_top = -36.0
+offset_right = 151.0
+offset_bottom = -13.0
+horizontal_alignment = 1
+vertical_alignment = 1
